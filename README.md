@@ -1,4 +1,4 @@
-# Aman Khatana
+![Aman Khatana | Software Developer](profile-banner.png)# Aman Khatana
 
 **Software developer · API integrations · Workflow automation**
 
@@ -6,7 +6,7 @@ I build software that connects business workflows to APIs and data. At Insta Uti
 
 Ghaziabad, India · [LinkedIn](https://www.linkedin.com/in/amankhatana/)
 
-![Decorative circuit banner](profile-banner.png)
+
 
 ## What I build at work
 
