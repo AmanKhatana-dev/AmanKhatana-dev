@@ -1,4 +1,5 @@
-![Aman Khatana | Software Developer](profile-banner.png)# Aman Khatana
+![Aman Khatana | Software Developer](profile-banner.png)
+# Aman Khatana
 
 **Software developer · API integrations · Workflow automation**
 
